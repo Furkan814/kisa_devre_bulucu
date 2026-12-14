@@ -1,0 +1,27 @@
+Referans,Deger,Adet,Kilif,Gorevi
+U5,ESP32 DevKitC 38-Pin (25.5mm),1,Ortak_Kiliflarim:ESP32_38Pin_25.5mm_genislik,Ana mikrodenetleyici (ADS1115 okuma / TFT / Buzzer PWM / Pil izleme)
+U4,ADS1115 16-Bit I2C ADC Modulu,1,Ortak_Kiliflarim:ADS1115_Module,4-telli Kelvin diferansiyel mikrovolt olcumu (0x48 / +/-256mV)
+U6,2.4 inc ILI9341 SPI TFT + Touch,1,Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical,Miliohm degeri / yakinlik cubugu / pil durumu ekrani (kablolu header)
+U2,TP4056 USB-C Korumali Sarj Modulu,1,Ortak_Kiliflarim:TP4056_18650_Sarj_Modulu,18650 Li-ion pil sarji ve DW01A asiri desarj / kisa devre korumasi
+U3,MT3608 DC-DC Boost Modulu,1,Ortak_Kiliflarim:MT3608_Module,Pil/USB girisini kararli +5.20V sistem beslemesine yukseltir
+U1,LM317 (TO-220),1,Package_TO_SOT_THT:TO-220-3_Vertical,83.3 mA sabit olcum akim kaynagi
+Q1,2N2222 (TO-39 Metal NPN),1,Package_TO_SOT_THT:TO-39-3,Pasif buzzer PWM surucu transistoru
+BZ1,Pasif Buzzer,1,Ortak_Kiliflarim:Buzzer_12V_Pasif,Dirence gore frekans degistiren (320-3400Hz) sesli kisa devre takibi
+F1,500mA Cam Sigorta + 5x20 Yuva,1,Ortak_Kiliflarim:20mm_cam_sigorta_kutusu,FORCE+ prob cikisi canli kart koruma sigortasi
+D1,1N5819 Schottky Diyot,1,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Acik devre prob gerilimini ~0.31V ile sinirlar (silisyum guvenli)
+D2;D3,1N5819 Schottky Diyot,2,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,USB / Pil guc yolu OR-ing diyotlari
+D4;D5;D6;D7,1N4148 Hizli Diyot,4,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,ADS1115 A0/A1 giris asiri/ters gerilim koruma diyotlari
+D8,1N4148 Hizli Diyot,1,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Buzzer ters EMF (flyback) koruma diyodu
+R1;R2;R3;R4,15 Ohm (1/4W),4,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,LM317 2S2P (15 Ohm) sabit akim ayar direncleri (83.3mA)
+R5;R6,100 kOhm (1/4W),2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Pil gerilimi 1:2 bolucu (VBAT_ADC)
+R7;R8,100 kOhm (1/4W),2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,USB 5V algilama 1:2 bolucu (USB_SENSE)
+R9;R13;R14,100 kOhm (1/4W),3,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Acik prob (OPEN) ongerilim devresi direncleri
+R10,10 kOhm (1/4W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Acik prob (OPEN) 0.30V referans bolucu alt direnci
+R11;R12,4.7 kOhm (1/4W),2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,SENSE_P / SENSE_N 19V koruma ve RC filtre direncleri
+R15;R16,4.7 kOhm (1/4W),2,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,I2C SCL ve SDA pull-up direncleri
+R17;R18;R19;R21,10 kOhm (1/4W),4,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,TOUCH_IRQ / BTN_ZERO / BTN_MUTE pull-up ve Buzzer paralel direnci
+R20,1 kOhm (1/4W),1,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Q1 (2N2222) baz akim sinirlama direnci
+C2,22 uF (>=10V Elektrolitik),1,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,+5V cikis ana filtre kondansatoru
+C1;C3;C4;C5;C6;C7;C8;C9;C10,100 nF (Seramik),9,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,Besleme decoupling / ADS1115 diferansiyel filtre / buton debounce
+J1;J2;J3;J4,Kablo Lehim Pad (1x1),4,Connector_Wire:SolderWire-0.75sqmm_1x01_D1.25mm_OD2.3mm_Relief,FORCE+ / SENSE_P / SENSE_N / FORCE- Kelvin prob cikislari
+BT1;SW1;SW2;SW3,Kablo Lehim Pad (1x2),4,Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm_Relief,18650 Pil / Guc Anahtari / ZERO ve MUTE kasa buton baglantilari

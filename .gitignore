@@ -1,0 +1,7 @@
+*.lck
+*.bak
+*-backups/
+.history/
+__pycache__/
+.DS_Store
+Thumbs.db
